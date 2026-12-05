@@ -1,0 +1,35 @@
+# A 3-node replicated key-value store.
+#
+#   docker compose up --build
+#   curl -L -X PUT --data world http://localhost:7000/v1/keys/hello
+#   curl -L http://localhost:7001/v1/keys/hello
+#
+# Kill any one container and the cluster keeps serving; restart it and it
+# catches up from its volume. (-L follows the redirect to the current leader;
+# the leader's address is a container hostname, so from the host use the CLI
+# inside a container instead:  docker compose exec n0 raftkv-cli kv ... )
+x-node: &node
+  build: .
+  restart: unless-stopped
+
+services:
+  n0:
+    <<: *node
+    command: ["--id", "0", "--peers", "n0:7000,n1:7000,n2:7000", "--data-dir", "/data", "--log-level", "info"]
+    ports: ["7000:7000"]
+    volumes: ["n0-data:/data"]
+  n1:
+    <<: *node
+    command: ["--id", "1", "--peers", "n0:7000,n1:7000,n2:7000", "--data-dir", "/data", "--log-level", "info"]
+    ports: ["7001:7000"]
+    volumes: ["n1-data:/data"]
+  n2:
+    <<: *node
+    command: ["--id", "2", "--peers", "n0:7000,n1:7000,n2:7000", "--data-dir", "/data", "--log-level", "info"]
+    ports: ["7002:7000"]
+    volumes: ["n2-data:/data"]
+
+volumes:
+  n0-data:
+  n1-data:
+  n2-data:

@@ -1,0 +1,14 @@
+# Build output
+/bin/
+*.exe
+*.test
+*.out
+
+# Local cluster data
+/data/
+/.raftkv-local/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
