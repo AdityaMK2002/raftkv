@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/linearize"
-	"github.com/your-username/raftkv/internal/rpcclient"
-	"github.com/your-username/raftkv/internal/sim"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/linearize"
+	"github.com/AdityaMK2002/raftkv/internal/rpcclient"
+	"github.com/AdityaMK2002/raftkv/internal/sim"
 )
 
 func newCluster(t *testing.T, n int, opts sim.Options) *sim.KVCluster {

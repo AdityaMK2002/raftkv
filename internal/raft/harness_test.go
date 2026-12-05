@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/raft"
-	"github.com/your-username/raftkv/internal/storage"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/storage"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // harness runs a cluster of Raft nodes over the simulated network. Every node

@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/rsm"
-	"github.com/your-username/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/rsm"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
 )
 
 type opKind string

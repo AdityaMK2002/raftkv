@@ -5,10 +5,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/rpcclient"
-	"github.com/your-username/raftkv/internal/shardctrler"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/rpcclient"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // Clerk is the client library for the sharded store. It asks the controller

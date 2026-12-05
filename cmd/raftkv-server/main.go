@@ -19,8 +19,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/your-username/raftkv/internal/node"
-	"github.com/your-username/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/node"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
 )
 
 func main() {

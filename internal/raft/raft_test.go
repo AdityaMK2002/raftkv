@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
 )
 
 const electionTimeout = 400 * time.Millisecond // upper bound of the default range

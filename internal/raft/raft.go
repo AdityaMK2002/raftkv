@@ -22,8 +22,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/your-username/raftkv/internal/storage"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/storage"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 const tickInterval = 10 * time.Millisecond

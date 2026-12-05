@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/sim"
+	"github.com/AdityaMK2002/raftkv/internal/sim"
 )
 
 func newCtrl(t *testing.T, n int, opts sim.Options) *sim.ShardCluster {

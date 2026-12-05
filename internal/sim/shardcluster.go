@@ -6,10 +6,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/your-username/raftkv/internal/shardctrler"
-	"github.com/your-username/raftkv/internal/shardkv"
-	"github.com/your-username/raftkv/internal/storage"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/shardkv"
+	"github.com/AdityaMK2002/raftkv/internal/storage"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // ShardCluster is a complete sharded deployment on one simulated network: a

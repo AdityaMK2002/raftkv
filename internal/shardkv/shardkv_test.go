@@ -10,12 +10,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/linearize"
-	"github.com/your-username/raftkv/internal/rpcclient"
-	"github.com/your-username/raftkv/internal/shardctrler"
-	"github.com/your-username/raftkv/internal/shardkv"
-	"github.com/your-username/raftkv/internal/sim"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/linearize"
+	"github.com/AdityaMK2002/raftkv/internal/rpcclient"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/shardkv"
+	"github.com/AdityaMK2002/raftkv/internal/sim"
 )
 
 const settleTimeout = 20 * time.Second

@@ -4,10 +4,10 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/your-username/raftkv/internal/raft"
-	"github.com/your-username/raftkv/internal/rsm"
-	"github.com/your-username/raftkv/internal/storage"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/rsm"
+	"github.com/AdityaMK2002/raftkv/internal/storage"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // ServerConfig configures one replica of the controller group.

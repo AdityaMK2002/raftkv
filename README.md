@@ -146,21 +146,6 @@ This is a teaching/portfolio implementation. Known gaps, deliberately left out o
 
 Ideas: WAL + batched persistence, ReadIndex/lease reads, chunked snapshots, membership changes, session expiry, Prometheus metrics, a Jepsen-style external test harness.
 
-## Make it yours
-
-The module path is a placeholder. Rename it before publishing:
-
-```sh
-# PowerShell
-Get-ChildItem -Recurse -Include *.go,go.mod | ForEach-Object {
-  (Get-Content $_ -Raw) -replace 'github.com/your-username/raftkv','github.com/YOU/raftkv' | Set-Content $_ -NoNewline
-}
-# bash
-grep -rl 'your-username/raftkv' . | xargs sed -i 's#your-username/raftkv#YOU/raftkv#g'
-```
-
-Also put your name in `LICENSE`.
-
 ## References
 
 - Ongaro & Ousterhout, [*In Search of an Understandable Consensus Algorithm*](https://raft.github.io/raft.pdf) (the Raft paper)

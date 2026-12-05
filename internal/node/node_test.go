@@ -11,12 +11,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/node"
-	"github.com/your-username/raftkv/internal/raft"
-	"github.com/your-username/raftkv/internal/shardctrler"
-	"github.com/your-username/raftkv/internal/shardkv"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/node"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/shardkv"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // These are end-to-end tests: real HTTP listeners on localhost, real file

@@ -20,10 +20,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/shardctrler"
-	"github.com/your-username/raftkv/internal/shardkv"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/shardkv"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 const usage = `raftkv-cli: client for a raftkv cluster

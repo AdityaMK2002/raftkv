@@ -25,9 +25,9 @@ package shardkv
 import (
 	"hash/fnv"
 
-	"github.com/your-username/raftkv/internal/kv"
-	"github.com/your-username/raftkv/internal/rsm"
-	"github.com/your-username/raftkv/internal/shardctrler"
+	"github.com/AdityaMK2002/raftkv/internal/kv"
+	"github.com/AdityaMK2002/raftkv/internal/rsm"
+	"github.com/AdityaMK2002/raftkv/internal/shardctrler"
 )
 
 // NShards is the number of shards, fixed by the controller.

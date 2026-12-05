@@ -5,9 +5,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/your-username/raftkv/internal/raft"
-	"github.com/your-username/raftkv/internal/storage"
-	"github.com/your-username/raftkv/internal/transport"
+	"github.com/AdityaMK2002/raftkv/internal/raft"
+	"github.com/AdityaMK2002/raftkv/internal/storage"
+	"github.com/AdityaMK2002/raftkv/internal/transport"
 )
 
 // LiveNode is a running replica as seen by the simulator.
